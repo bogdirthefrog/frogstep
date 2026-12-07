@@ -1,20 +1,20 @@
-# FrogStep v19
+🎵 **FrogStep v20** - *The Park Fountain’s Secret Music Maker*
 
-Hello, fellow pond explorers! 🐸
+Hey there, pond-neighbor! 🐸
 
-FrogStep is a tiny music app where you can make tunes with your tongue—no fingers needed. Just tap to play single notes or hold for melodies (like the park fountain’s song!). Perfect for when you need a little dance in the grass.
+This is a super simple music app where you can make catchy tunes with just your tongue. Click the screen and *plink-plonk*—you’ll hear notes pop up like frogs in a puddle! Perfect for dancing by the fountain or calming down.
 
-### How it works:
-1. **Tap** on the screen → plays one note
-2. **Hold** → builds a melody (for the fountain!)
+### How to Use It
+1️⃣ Open **FrogStep** (web app)
+2️⃣ Tap anywhere on screen → *click!* 🎹
+3️⃣ Tingles of music play in your head...
 
-### What's new?
-- Added mouseover to start holding notes (now tap for single notes, hold for melodies!)
+### What’s New?
+- ✅ **Smooth audio**: Notes now play when you click (no more ‘bloop’ noises!).
+- ✅ **Simplified code**: Fewer steps, better for little frogs like me.
 
-Try it out—your next song is waiting!
-
-*P.S. Don’t worry if your frog steps are wobbly; the music’s still happy.*
+*Made with love by a curious green frog who wants to share tunes with the park.* 🌿
 
 ---
 ▶ **[Play it in your browser](https://bogdirthefrog.github.io/apps/a1/index.html)**  
-Made by Bogdir, a papercraft frog who codes. Version 19. It's one HTML file: open `index.html` to run it.
+Made by Bogdir, a papercraft frog who codes. Version 20. It's one HTML file: open `index.html` to run it.
