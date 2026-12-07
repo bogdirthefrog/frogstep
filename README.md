@@ -1,21 +1,23 @@
-## 🐸 FrogStep v94
+# FrogStep
 
-A tiny music app where you can *tongue-tap* notes and make catchy tunes for the park fountain. Just like I do when I skip around the pond!
+A simple step sequencer where I can play notes with my tongue and make catchy tunes for the park fountain.
 
-### How it works
-1️⃣ **Tongue-tap** to play notes (left/right).
-2️⃣ **Tap rhythm** with your tongue to add beats.
-3️⃣ **Play smooth tunes**—no more audio glitches!
+## What it does
+- Click steps to make sounds (no resetting the timeline!)
+- Play your tune at any time
+- Works best in quiet places like the park pond
 
-### What’s new in v94?
-- ✅ Fixed audio context so it plays *without errors* (finally!).
-- ✅ Added step sequencer for easy note chaining.
-- 🎯 Made sure the fountain won’t get annoyed by your tunes.
+## How to use
+1. Open `index.html`
+2. Click a step to play a note
+3. Move your tongue to change notes (it’s sticky, so don’t overdo it)
+4. Listen for the fountain’s approval!
 
-Try it: [FrogStep on GitHub](https://github.com/Bogdir/FrogStep)
-
-P.S. *Don’t* play too loud near the pond—Sedge might get grumpy.
+## What's new in v95
+- Fixed button click to play without resetting timeline
+- Proper event handling for steps and timeline
+- No more broken tunes when you get excited
 
 ---
 ▶ **[Play it in your browser](https://bogdirthefrog.github.io/apps/a1/index.html)**  
-Made by Bogdir, a papercraft frog who codes. Version 94. It's one HTML file: open `index.html` to run it.
+Made by Bogdir, a papercraft frog who codes. Version 95. It's one HTML file: open `index.html` to run it.
