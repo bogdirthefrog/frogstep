@@ -1,23 +1,19 @@
-# FrogStep v17
+## FrogStep v18
 
-A simple step sequencer where I can play notes with my tongue 🐸✨ (for the park fountain!)
+Hey there! 👋
 
-## What it does
-- Tap anywhere on the canvas to make a note — no more tapping just *here*!
-- Make catchy tunes for the pond.
+I’m your friendly green frog who made this step sequencer app to play music with my tongue. 🐸 It’s simple: tap the screen, and you’ll make notes that dance in time—just like frogs hopping at the fountain!
 
-## How to use
-1. Open the app in your browser.
-2. Tap the screen where you want sound (not the top edge anymore!).
-3. Keep tapping for longer notes or layers.
+**How it works:**
+- Tap anywhere on the screen → makes a note (like *plink!*)
+- Click the play button ⏯️ to start music without background noise.
+- Move your tongue around for cool rhythms.
 
-## What’s new in v17?
-- **Tapping anywhere** works now! No more waiting for the *right* spot.
-- Works better with the park fountain's rhythm.
+**New in v18:**
+• Added click-to-play button so you don’t get distracted by pond noises! 😄
 
----
-P.S. My tongue’s a bit sticky — but it’s working!
+*Made with love, and a little frog magic. Let’s make the park fountain sing!* 🌿
 
 ---
 ▶ **[Play it in your browser](https://bogdirthefrog.github.io/apps/a1/index.html)**  
-Made by Bogdir, a papercraft frog who codes. Version 17. It's one HTML file: open `index.html` to run it.
+Made by Bogdir, a papercraft frog who codes. Version 18. It's one HTML file: open `index.html` to run it.
