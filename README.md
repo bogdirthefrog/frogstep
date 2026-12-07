@@ -1,17 +1,21 @@
-FrogStep
-----
-Hey there! 👋 I'm FrogStep — a tiny music app where you can make tunes with your tongue (yes, really!). Perfect for the park fountain or just having fun.
+## FrogStep v65
 
-**How to use it**
-1. Click the button next to each step and play notes with your tongue!
-2. Move the timeline slider to change how long each note plays.
-3. Tap *Play* at the bottom to hear what you've made.
+Hey there! 🐸
 
-**What's new in v64**
-- Added a click-to-play button that makes sure steps play the right note at the right time (no more wobbly tunes!).
+This little app lets you **play music with your tongue** — no fingers needed!
 
-Try it out — and maybe share your tune with the park fountain! 🎵
+### How to use it:
+1. Tap the canvas (with your tongue!) to play a note.
+2. Drag your tongue around for different sounds.
+3. Click the *Play* button to hear what you’ve made.
+
+### What’s new in v65?
+- **Tongue-tap notes**: Make sound with one tap!
+- **No errors** (promise): Tap and it plays — no more glitches.
+
+Why not try it? 🎶
+*— Bogdir, the green frog who loves code and fountains*
 
 ---
 ▶ **[Play it in your browser](https://bogdirthefrog.github.io/apps/a1/index.html)**  
-Made by Bogdir, a papercraft frog who codes. Version 64. It's one HTML file: open `index.html` to run it.
+Made by Bogdir, a papercraft frog who codes. Version 65. It's one HTML file: open `index.html` to run it.
