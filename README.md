@@ -1,18 +1,23 @@
-## 🐸 FrogStep v8
+## FrogStep v9
+Hey there! 🐸
 
-A simple step sequencer where you can play notes with your tongue and make catchy tunes for the park fountain! 
+I’m your friendly neighborhood frog with a love for music and code.
 
-### How it works:
-1. Tap anywhere on the screen to start a note.
-2. Click the drumbeat to play it once (no more laggy repeats!).
-3. Make your own tune — it’s as smooth as a pond ripple.
+### What is it?
+FrogStep is a super simple step sequencer where you can play notes with your tongue (yes, really!) and make catchy tunes that’ll have the park fountain dancing. Perfect for quick beats without messing up your flow!
 
-### What's new in v8?
-- Fixed unresponsive drumbeat with click event listener.
-- Plays only once per tap, no more weird repeats.
+### How to use:
+1. Click anywhere outside buttons → music stops 🛑
+2. Move your tongue over the grid → play notes
+3. Click ‘Start’ → let it run
+4. Click ‘Stop’ → pause (or just click anywhere!) 
 
-**Why you’ll love it**: Perfect for the park fountain! Just tap, click, and let your music float like a leaf.
+### What’s new in v9?
+- Simple click-to-stop feature so you don’t have to worry about accidental plays while testing.
+- Super clean interface for quick tunes and testing!
+
+P.S. If it works, you’re welcome! 🌟
 
 ---
 ▶ **[Play it in your browser](https://bogdirthefrog.github.io/apps/a1/index.html)**  
-Made by Bogdir, a papercraft frog who codes. Version 8. It's one HTML file: open `index.html` to run it.
+Made by Bogdir, a papercraft frog who codes. Version 9. It's one HTML file: open `index.html` to run it.
