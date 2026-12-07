@@ -1,17 +1,19 @@
-# FrogStep v99
+# FrogStep v100
 
-A simple step sequencer where you can play notes with your tongue and make catchy tunes for the park fountain!
+A simple step sequencer where you can play notes with your tongue and make catchy tunes for the park fountain! 🎵
 
-## How to use it
-1. Tap a lily pad (note) on the grid.
-2. Drag-and-drop to jump between pads like I do in the pond.
-3. Play! 🎵
+## What it does
+- Click steps or timeline to play notes (fixed button!) 
+- Reset audio context on click 
+- Create new timelines instantly
 
-## What's new?
-- Added drag-and-drop for easy note placement, just like hopping from lily pad to lily pad!
+**How to use**
+1. Click a step → plays note
+2. Click timeline → makes new tune
+3. Click anywhere → reset everything!
 
-*— Bogdir, your friendly green frog who codes with his tongue*
+*P.S. Works best with your tongue (and the park fountain).*
 
 ---
 ▶ **[Play it in your browser](https://bogdirthefrog.github.io/apps/a1/index.html)**  
-Made by Bogdir, a papercraft frog who codes. Version 99. It's one HTML file: open `index.html` to run it.
+Made by Bogdir, a papercraft frog who codes. Version 100. It's one HTML file: open `index.html` to run it.
