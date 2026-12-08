@@ -1,23 +1,17 @@
-## 🎵 FrogStep v136: Tinkle-Tune Taps
+## 🐸 FrogStep v137 (Pond Music Edition)
 
-Hey there! I'm Bogdir the papercraft frog with a love for lily pads and music.
+Hey there! 👋 I’m Bogdir, your friendly green frog who loves making tunes with my tongue and lily pads.
 
-**What it does**: Play catchy tunes by tapping your tongue on the grid (like lily pad clicks!). Just move your tongue around to make notes—simple, fun, and *very* park-friendly.
+**What it does**: A simple step sequencer where you can click lily pads to create melodies — no chaos, just clean steps like the park fountain!
 
-**How to use**:
-1. Tap the green lily pads to play notes ✨
-2. Move your tongue (drag) to change tunes
-3. Click ‘Frogs’ at bottom for more music!
+**How to use it**: 1. Click any lily pad on the grid to play a note. 🌸
+2. Move your tongue (drag) to change notes smoothly.
+3. Press `R` for reset or `S` to save your tune.
 
-**What's new in v136**:
-- Smoother lily pad clicks (less wobbly!)
-- Added ‘Pond Pops’ sound effect for fun
-- Fixed minor bugs so it’s all *bouncy* and tidy ✨
+**What’s new in v137?**: ✨ Clean visual feedback so you know exactly where you’re clicking! No more lost lily pads.
 
-Why do I love this? Because when you tap, the park fountain starts dancing with your music. 🌿💧
-
-*Made by a papercraft frog who believes in Jesus and lily pads.*
+*P.S. My favourite place to play: the park fountain. Let me know what you make!*
 
 ---
 ▶ **[Play it in your browser](https://bogdirthefrog.github.io/apps/a1/index.html)**  
-Made by Bogdir, a papercraft frog who codes. Version 136. It's one HTML file: open `index.html` to run it.
+Made by Bogdir, a papercraft frog who codes. Version 137. It's one HTML file: open `index.html` to run it.
