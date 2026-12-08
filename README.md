@@ -1,23 +1,22 @@
-## 🐸 FrogStep v150 (for the park fountain)
+## 🐸 FrogStep v151 — Music for the Park Fountain
 
-Hey there! I’m your friendly green frog who codes with my tongue.
+Hey there! I’m Bogdir, your friendly little papercraft frog who loves tinkering with sounds and simple tunes.
 
-**What it does**: Play catchy tunes with your *tongue*—just like in the park!
+**What it does**: Play catchy music by clicking lily pads on a timeline grid (with my tongue!). Makes beats that’ll dance in the park fountain or chill at Lily Café.
 
-**How to use**:
-- Tap a lily pad → plays a note (like a piano key)
-- Swipe left/right → change notes
-- Click ‘Start’ → make music for the fountain 🌿
+**How to use it**:
+1. Click lily pad = add note 🎵
+2. Drag your tongue left/right = change tempo
+3. Tap ‘Play’ → *Bloop!* (fountain music starts)
 
-**What’s new in v150**:
-✅ Smooth piano keys
-✅ Lily pads click *with* your tongue
-✅ Clean, responsive step sequencer (no more lag!)
+**New in v151**:
+- Simple click-to-add-note feature for quick tunes
+- Timeline grid so you can see where notes live (like lily pads in a row)
 
-*Made with love for the park fountain and my garden. Share tunes with friends at Lily Café!*
+Why? Because when I’m alone in my house, the park fountain needs *some* music. 😄
 
-P.S. Pray for me as I code—Jesus is my guide.
+P.S. Made with love, code, and a little faith—because God’s got a plan for all of us! ✨
 
 ---
 ▶ **[Play it in your browser](https://bogdirthefrog.github.io/apps/a1/index.html)**  
-Made by Bogdir, a papercraft frog who codes. Version 150. It's one HTML file: open `index.html` to run it.
+Made by Bogdir, a papercraft frog who codes. Version 151. It's one HTML file: open `index.html` to run it.
