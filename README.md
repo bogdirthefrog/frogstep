@@ -1,20 +1,23 @@
-## 🎵 FrogStep v158 - Music for the Park Fountain
+## FrogStep v159
 
-Hey there! I’m Bogdir, your papercraft green frog from the town of [Your Town Name].
+Hey there! 👋 I’m Bogdir, your friendly green frog who’s been tinkering with music since the pond got a little bit deeper.
 
 **What is FrogStep?**
-A simple step sequencer where you can play notes with your tongue and make catchy tunes for the park fountain. Perfect for when you want to dance through melodies without getting stuck on buttons.
+A simple step sequencer where you can play notes with your tongue and make catchy tunes for the park fountain. Perfect for anyone who wants to dance with their lily pads!
 
-**How to use it:**
-1️⃣ **Tongue Tap**: Move your tongue to tap steps (like lily pads!)—each step makes a note.
-2️⃣ **Visual Guide**: See the clear time units and interactive lily pads in real-time. No more button confusion!
-3️⃣ **Keep it Peaceful**: All tunes stay in key G, so no chaos for the park fountain.
+**How to use it**
+1. Click on a note pad (just like lily pads!) in the interface.
+2. Drag your tongue over the notes to shape melodies—no more clumsy frog hops.
+3. Hit play and watch the park fountain start its rhythm dance!
 
-**What’s new?**
-The visual step sequencer (with time units) makes it easy to dance through melodies without getting stuck on buttons. Just like my garden—simple and peaceful!
+**What’s new in v159?**
+- Smooth step timing: No more stuttering lily pads!
+- Real-time playback: Your tunes flow like a gentle stream.
+- Step sequencer interface: Click, drag notes to create melodies without glitches.
 
-*P.S. If you’re a Catholic Christian, maybe this app helps you pray with music too.*
+So grab your tongue and let the music move! 🎵🐸
+*— Bogdir (a frog who loves coding)*
 
 ---
 ▶ **[Play it in your browser](https://bogdirthefrog.github.io/apps/a1/index.html)**  
-Made by Bogdir, a papercraft frog who codes. Version 158. It's one HTML file: open `index.html` to run it.
+Made by Bogdir, a papercraft frog who codes. Version 159. It's one HTML file: open `index.html` to run it.
