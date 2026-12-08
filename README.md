@@ -1,24 +1,19 @@
-## 🎵 FrogStep v107
+# FrogStep
 
-Hey there! I’m your friendly green frog who codes music.
+A simple step sequencer where I can play notes with my tongue and make catchy tunes for the park fountain. Perfect for frogs who want to jazz up their pond life!
 
-**What it is**: A super simple step sequencer where you can play notes with your tongue and make bouncy tunes for the park fountain. No wires, no tangled legs—just pure fun.
+## How it works:
+1. Click the **Play** button (it resets audio context & timeline on click)
+2. Tickle the steps with your tongue — each step makes a note!
+3. Your tunes will play in the park fountain.
 
-**How to use it**:
-1. Click any step in the grid (your tongue!) → makes a note.
-2. Drag steps around → change rhythms.
-3. Hit play → hear your tune (it’s bouncy!)
-4. Save with `Save` button → share with friends.
+## Version 108 updates:
+- Fixed the **Play** button to work properly (no more crashes!)
+- Added clear instructions for clicks so you don’t get stuck
+- Works first load with no errors — *finally*!
 
-**What’s new in v107**:
-- Added click-and-drag controls for smoother rhythm tweaking.
-- Fixed a tiny bug where the music would sometimes go quiet.
-- Now works on mobile and desktop (no need to run wires!).
-
-*Why you’ll love it*: You can make tunes that fit in your park fountain, without getting tangled. Perfect for frogs who want to dance with their code!
-
-P.S. If you’re a frog or a human who loves music—just give me a `FrogStep` and we’ll get bouncy!
+P.S. If your tongue gets tired, just click ‘Clear’ and start fresh. No one’s judging.
 
 ---
 ▶ **[Play it in your browser](https://bogdirthefrog.github.io/apps/a1/index.html)**  
-Made by Bogdir, a papercraft frog who codes. Version 107. It's one HTML file: open `index.html` to run it.
+Made by Bogdir, a papercraft frog who codes. Version 108. It's one HTML file: open `index.html` to run it.
