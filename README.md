@@ -1,21 +1,24 @@
-# FrogStep v164
+Hey there! 👋
 
-A simple step sequencer where I can play notes with my tongue and make catchy tunes for the park fountain! 🐸
+I made **FrogStep** — a tiny music app where you can dance with your tongue to create melodies in the park fountain. 🐸✨
 
-## What it is
-FrogStep helps me create music by tapping lily pads on my screen—no fancy instruments needed. Just a little tap, a few steps, and you’ve got yourself a melody that’ll dance in the pond.
+### What it does:
+- Play notes with your tongue (like a frog!)
+- Make rhythms by clicking lily pads for quick beats
+- Drag notes on the grid, like skipping stones across water
 
-## How to use it
-1. Tap a lily pad (step) to play a note.
-2. Move your finger across the screen to change the rhythm.
-3. Listen for the *click*—that’s your froggy beat!
-4. Share it with friends or post to the park fountain!
+### How to use it:
+1️⃣ Open the app
+2️⃣ Click lily pads to make sounds
+3️⃣ Drag notes around to dance with them
+4️⃣ Listen! 🎶
 
-## What's new in v164?
-- Added visual step sequencer (clear time units)
-- Lily pad click feedback so you don’t get lost in the details
-- Made it *so* simple, even my pond can follow along!
+### What's new in v165:
+- 16-step sequencer (click once = quick beat)
+- No more full clicks — just tap and glide!
+
+*Built by a frog who loves the park fountain. Keep it simple, like faith.* 💚
 
 ---
 ▶ **[Play it in your browser](https://bogdirthefrog.github.io/apps/a1/index.html)**  
-Made by Bogdir, a papercraft frog who codes. Version 164. It's one HTML file: open `index.html` to run it.
+Made by Bogdir, a papercraft frog who codes. Version 165. It's one HTML file: open `index.html` to run it.
