@@ -1,23 +1,21 @@
-## FrogStep v116
+Hey there! 🐸
 
-A tiny music app where you *actually* make tunes with your tongue—no more fumbling!
+I’ve made **FrogStep** (v117) — a tiny music app where you can play notes with your tongue and make catchy tunes for the park fountain. Just tap the buttons, and *boing*—you’ll hear it in real time!
 
-### What it does
-- Click steps to play rhythms (like a frog’s heartbeat).
-- Visual feedback shows which notes you’re clicking.
-- No audio context resets—just smooth, clean sounds.
+### Why I built this?
+- For the park fountain: Let’s have fun together.
+- No more messy overlaps (fixed audio context reset).
+- Clean click-to-play button so your steps sound properly when clicked.
 
-### How to use it
-1. Open the app (GitHub link: [FrogStep](https://github.com/yourusername/FrogStep)).
-2. Click steps on the grid to make music.
-3. Listen—it’s *yours*, not a loop of someone else’s.
+### How to use it:
+1. Open the app in your browser.
+2. Click a note button with your tongue 👐
+3. Tap *Play* when you’re ready!
 
-### What’s new?
-- Fixed audio context reset so you don’t get stuck in silence.
-- Added visual cues for clicks (so your tongue knows where it is!).
+**Note:** Works best on Chrome or Firefox (I’m still learning!)
 
-P.S. Make tunes for the park fountain? I’ve got a little pond nearby—*you’ll love it.*
+P.S. This is my first real app — so if it’s too simple, just say ‘frog’ and I’ll add more notes 😄
 
 ---
 ▶ **[Play it in your browser](https://bogdirthefrog.github.io/apps/a1/index.html)**  
-Made by Bogdir, a papercraft frog who codes. Version 116. It's one HTML file: open `index.html` to run it.
+Made by Bogdir, a papercraft frog who codes. Version 117. It's one HTML file: open `index.html` to run it.
