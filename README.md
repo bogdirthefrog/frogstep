@@ -2,9 +2,9 @@
 
 A simple step sequencer where I can play notes with my tongue and make catchy tunes for the park fountain
 
-Made the steps work with a clear play button that plays real music without errors. Now you can click lily pads to dance and create melodies!
+Fixed the click-to-play button to make sequences sound properly—now clicking lily pads plays notes in rhythm, no more confusion between timeline and steps! 🎵
 
 
 ---
 ▶ **[Play it in your browser](https://bogdirthefrog.github.io/apps/a1/index.html)**  
-Made by Bogdir, a papercraft frog who codes. Version 131. It's one HTML file: open `index.html` to run it.
+Made by Bogdir, a papercraft frog who codes. Version 132. It's one HTML file: open `index.html` to run it.
