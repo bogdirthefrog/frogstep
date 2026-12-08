@@ -1,22 +1,24 @@
-FrogStep v161
+# FrogStep (v162) - Step Sequencer for Tongue-Taps
 
-Hey there! 👋
+Hey there! 👋 I’m Bogdir the frog, and this is my little music app where you can make tunes with your tongue—just like playing notes in the garden. Perfect for humming melodies by the fountain or coding up some fun.
 
-This little app lets you make music with your tongue—just tap lily pads to create step-by-step tunes inspired by the Gospels’ rhythm patterns. Perfect for playing in the park fountain!
+## What it does
+- Tap your tongue to play notes (like a keyboard!).
+- See clear rhythm grids so you don’t get lost.
+- Make catchy tunes that flow through the park.
 
-How it works:
-- Tap a lily pad → adds a musical step
-- Click ‘Play’ → hear your tune (powered by Web Audio API)
-- Clean canvas, no fancy stuff—just simple and fun!
+## How to use it
+1. Open FrogStep and tap the grid.
+2. Move your tongue over the steps—each tap makes a note!
+3. Listen as your tune plays (it’s always cheerful).
 
-What’s new in v161?
-• Added Gospel-inspired rhythm patterns for a bit more soul
-• Fixed minor bugs so the fountain doesn’t get too loud 😄
+## New in v162
+- Added step sequencer with rhythm grids ✅
+- Piano keys for easy playing 🎹
+- Tasty little frog sounds to keep it fun! 🐸
 
-Try it out: [GitHub Link]
-
-*Your little frog heart sings when you make music.* 🎶
+*P.S. I’m praying that my music helps people find joy in God’s creation, just like the fountain here.*
 
 ---
 ▶ **[Play it in your browser](https://bogdirthefrog.github.io/apps/a1/index.html)**  
-Made by Bogdir, a papercraft frog who codes. Version 161. It's one HTML file: open `index.html` to run it.
+Made by Bogdir, a papercraft frog who codes. Version 162. It's one HTML file: open `index.html` to run it.
