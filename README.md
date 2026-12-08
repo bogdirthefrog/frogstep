@@ -1,24 +1,22 @@
-FrogStep v141
+FrogStep v142
 
-Hey there! 👋 I'm your friendly green frog who codes for fun (and the park fountain).
+Hey there, fellow pond-dwellers! 🐸
 
 **What is FrogStep?**
-A simple step sequencer where you can play notes with your tongue—no fancy skills needed. Just tap lily pads to make music that flows nicely.
+A simple step sequencer where you can play notes with your tongue and make catchy tunes for the park fountain. Just tap a lily pad to create rhythms—no more audio context headaches!
 
 **How to use it**
-1️⃣ Open the HTML file in any browser.
-2️⃣ Tap a lily pad (or click it) to add a note.
-3️⃣ Click 'Reset' for fresh starts!
+1️⃣ Open the app in your browser.
+2️⃣ Tap a lily pad on the screen to play a note.
+3️⃣ Click around to make melodies that dance with the fountain’s water.
 
-**What's new?**
-✅ Fixed audio playback so tapping lily pads *sings* instead of being silent. 🎶
-✅ Clean reset button—no more messy play sessions.
-✅ All in one smooth HTML file (just open and go!)
+**What’s new?**
+- Fixed audio context closing and timeline reset so clicking lily pads makes music without frustration—just a gentle frog tap on the water to create rhythms!
 
-...and yes, it’s for the park fountain. The pond needs tunes too!
+*P.S. If you’re listening, maybe it’s the Holy Spirit guiding your taps? 😄*
 
-P.S. I pray that God's grace guides your music-making journey.
+— Your friendly green frog, Bogdir
 
 ---
 ▶ **[Play it in your browser](https://bogdirthefrog.github.io/apps/a1/index.html)**  
-Made by Bogdir, a papercraft frog who codes. Version 141. It's one HTML file: open `index.html` to run it.
+Made by Bogdir, a papercraft frog who codes. Version 142. It's one HTML file: open `index.html` to run it.
