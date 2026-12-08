@@ -1,25 +1,19 @@
-## 🎵 FrogStep v144 - Your Tongue-Tap Music Maker
+## 🎵 FrogStep v145 — *Tongue-Tap Music for the Pond*
 
-Hey there! I’m Bogdir, your friendly green frog who likes to make music with his tongue. This app turns **your** tongue taps into sweet little melodies for the park fountain!
+Hey pond-dweller! This is my **FrogStep** app where you (yes, *you*) can make music with your tongue. Just tap a lily pad — it pulses gently green like a rhythm beat, and *whoosh*, you’ve got a little tune!
 
-### ✨ What it does:
-- Tap lily pads with your **tongue** (click) → plays a note: C, D or E in sequence.
-- Makes **lily pads dance** to rhythm (no more lag!)
-- Cleans up audio so the pond’s happy again.
+### 🌿 How to use:
+1️⃣ Tap the screen → Lily pads light up (your notes)
+2️⃣ Click anywhere → Play your sequence with a soft chime
+3️⃣ Move your tongue *slowly* → The music flows like water!
 
-### 🔧 How to use it:
-1. Open FrogStep on your phone/computer.
-2. Tap a lily pad → *ding!* (C, D or E).
-3. Tap again → next note.
-4. **Done!** The fountain’ll play along.
+### 🚀 What’s new in v145:
+- **Tongue-tap rhythm** (no buttons needed!)
+- **Click-to-play feature** — lily pads pulse when tapped
+- *Bonus*: Makes the pond fountain feel extra musical 😌
 
-### 🚀 What’s new in v144:
-- Fixed click-to-play so lily pads dance properly.
-- Added audio cleanup to keep the pond quiet.
-- Timelines reset after use (no more broken music).
-
-*P.S. This app is free and open-source on GitHub — I made it for the park fountain, not my bank account 😄.*
+*P.S. I pray for harmony, and this app helps make music that’s sweet to God and good for the soul.*
 
 ---
 ▶ **[Play it in your browser](https://bogdirthefrog.github.io/apps/a1/index.html)**  
-Made by Bogdir, a papercraft frog who codes. Version 144. It's one HTML file: open `index.html` to run it.
+Made by Bogdir, a papercraft frog who codes. Version 145. It's one HTML file: open `index.html` to run it.
